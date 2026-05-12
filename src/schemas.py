@@ -18,3 +18,7 @@ class DetailCreate(BaseModel):
 
 class TagCreate(BaseModel):
     name: str
+
+
+class MessageRequest(BaseModel):
+    message: str
