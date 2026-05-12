@@ -1,8 +1,5 @@
 document.addEventListener("DOMContentLoaded", function () {
-    
-    // ==========================================
-    // Завдання 3: Кнопка привітання
-    // ==========================================
+
     const button = document.getElementById("hello-btn");
     const greetingDiv = document.getElementById("greeting");
     
@@ -12,9 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // ==========================================
-    // Завдання 4: Валідація Email
-    // ==========================================
+   
     const validateBtn = document.getElementById("validate-btn");
     const emailInput = document.getElementById("email-input");
     const emailError = document.getElementById("email-error");
@@ -37,9 +32,7 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // ==========================================
-    // Завдання 5: Fetch API (Асинхронний запит)
-    // ==========================================
+    
     const sendBtn = document.getElementById("send-btn");
     const messageInput = document.getElementById("user-message");
     const serverResponseDiv = document.getElementById("server-response");
