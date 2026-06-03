@@ -1,6 +1,8 @@
 from fastapi import APIRouter, Request
 from src.config import templates
 from src.schemas import MessageRequest
+from src.schemas import UserSubmission
+from src.services.form_handler import handle_submission
 
 router = APIRouter()
 
@@ -26,3 +28,11 @@ async def process_message(data: MessageRequest):
         "status": "success",
         "reply": f"Сервер успішно отримав текст: «{data.message}»"
     }
+
+@router.post("/api/submit")
+async def submit_form(data: UserSubmission):
+    # Викликаємо функцію з form_handler.py
+    service_result = handle_submission(data)
+    
+    # Повертаємо відповідь у форматі JSON
+    return {"status": "success", "data": data}

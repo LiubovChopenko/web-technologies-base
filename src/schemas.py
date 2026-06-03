@@ -22,3 +22,9 @@ class TagCreate(BaseModel):
 
 class MessageRequest(BaseModel):
     message: str
+
+
+class UserSubmission(BaseModel):
+    name: str
+    email: str
+    message: str
