@@ -3,7 +3,7 @@ from fastapi.staticfiles import StaticFiles
 from src.routes import router
 from fastapi.middleware.cors import CORSMiddleware
 
-app = FastAPI(title="Лабораторна робота №4")
+app = FastAPI(title="Лабораторна робота №5")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
